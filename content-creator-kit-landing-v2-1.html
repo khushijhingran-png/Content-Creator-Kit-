@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReelReady — Make Your First 3 Reels in 7 Days</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Poppins',sans-serif;background:#000;color:#fff;overflow-x:hidden;}
+.page{max-width:414px;margin:0 auto;position:relative;}
+
+/* ============ SCREEN 1 — HERO ============ */
+.s1{position:relative;overflow:hidden;}
+.s1-top{
+  background:linear-gradient(120deg,#FF7B7B,#FF8E53);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px 22px;
+}
+.logo{
+  font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1.5rem;
+  color:#1a1a3e;
+}
+.kit-btn{
+  background:linear-gradient(135deg,#FFD93D,#A8FF78);
+  color:#1a1a3e;font-weight:700;font-size:0.85rem;
+  padding:9px 18px;border-radius:50px;text-decoration:none;
+}
+.s1-body{
+  background:#000;
+  padding:30px 22px 50px;
+  position:relative;
+  min-height:780px;
+}
+.s1-bg-grid{
+  position:absolute;top:-40px;right:-120px;width:320px;height:320px;
+  background:
+    repeating-linear-gradient(0deg, rgba(255,140,80,0.4) 0 1px, transparent 1px 22px),
+    repeating-linear-gradient(90deg, rgba(255,140,80,0.4) 0 1px, transparent 1px 22px);
+  border-radius:50%;
+  filter:blur(0.3px);
+  -webkit-mask-image: radial-gradient(circle, black 40%, transparent 70%);
+  mask-image: radial-gradient(circle, black 40%, transparent 70%);
+}
+.free-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1.5px solid rgba(255,255,255,0.4);
+  border-radius:50px;padding:7px 16px;font-size:0.7rem;font-weight:600;
+  color:#eee;margin-bottom:26px;position:relative;
+}
+.free-pill .check{color:#A8FF78;}
+.hero-ring-wrap{position:relative;margin-bottom:18px;}
+.chrome-ring{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:340px;height:170px;border-radius:50%;
+  border:6px solid;
+  border-image: linear-gradient(135deg,#fff,#999,#fff,#bbb) 1;
+  opacity:0.9;
+}
+h1.hero-h1{
+  font-family:'Baloo 2',sans-serif;font-weight:800;
+  font-size:2.5rem;line-height:1.05;letter-spacing:-1px;
+  position:relative;z-index:2;padding:30px 0 30px;
+}
+.hl-orange{color:#FF8E53;text-shadow:0 0 18px rgba(255,142,83,0.5);}
+.hl-yellow{color:#FFD93D;}
+.hl-green{color:#A8FF78;text-shadow:0 0 18px rgba(168,255,120,0.5);}
+.hero-desc{
+  background:#fff;color:#3a1a4a;font-weight:600;font-size:0.85rem;
+  line-height:1.5;border-radius:14px;padding:16px 18px;
+  max-width:280px;margin-bottom:30px;position:relative;z-index:2;
+}
+.hero-img-wrap{
+  position:relative;display:flex;justify-content:center;align-items:center;
+  margin-bottom:34px;z-index:2;height:320px;
+}
+.hero-orb{
+  position:absolute;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, #FFD93D, #FF8E53 55%, #F953C6 100%);
+  top:50%;left:50%;transform:translate(-50%,-50%);
+  z-index:0;
+}
+.hero-phone-img{
+  width:160px;height:auto;position:relative;z-index:2;
+  filter:drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+}
+.float-icon{
+  position:absolute;width:40px;height:40px;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;font-size:1.15rem;
+  z-index:4;box-shadow:0 6px 16px rgba(0,0,0,0.4);
+}
+.fi-img{top:14px;left:6px;background:linear-gradient(135deg,#7FB8FF,#5B7FFF);}
+.fi-chat{top:18px;right:0px;background:linear-gradient(135deg,#D6B8FF,#9B6BFF);transform:rotate(-8deg);}
+.fi-heart{bottom:30px;left:2px;font-size:1.5rem;background:none;box-shadow:none;width:auto;height:auto;}
+.fi-hash{bottom:6px;left:50%;transform:translateX(-50%);color:#5FD9FF;font-weight:800;font-size:1.4rem;background:none;box-shadow:none;width:auto;height:auto;}
+.fi-at{bottom:30px;right:2px;color:#FF6B9D;font-weight:800;font-size:1.5rem;background:none;box-shadow:none;width:auto;height:auto;}
+.btn-rocket{
+  display:block;background:linear-gradient(135deg,#FFD93D,#A8FF78);
+  color:#1a1a3e;font-weight:800;font-size:1.1rem;text-align:center;
+  padding:18px;border-radius:50px;text-decoration:none;margin-bottom:14px;
+  position:relative;z-index:2;
+  box-shadow:0 8px 24px rgba(168,255,120,0.3);
+}
+.see-inside{
+  display:block;text-align:center;color:#FF8E9D;font-weight:600;
+  font-size:0.95rem;text-decoration:none;position:relative;z-index:2;
+}
+.chrome-swirl{
+  position:absolute;bottom:-20px;left:-40px;width:200px;height:200px;
+  opacity:0.9;z-index:1;
+}
+.s1-pink-fade{
+  position:absolute;bottom:0;left:0;right:0;height:160px;
+  background:linear-gradient(to top, #F953C6, transparent);
+  z-index:0;
+}
+
+/* ============ SCREEN 2 — STRUGGLE ============ */
+.s2{
+  background:#0a0510;
+  padding:50px 22px;
+  position:relative;
+  overflow:hidden;
+  min-height:900px;
+}
+.s2-glow1{position:absolute;top:-60px;left:-100px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,#F953C6 0%,transparent 70%);opacity:0.4;}
+.s2-glow2{position:absolute;bottom:100px;right:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,#667EEA 0%,transparent 70%);opacity:0.4;}
+.s2-blob{position:absolute;bottom:-60px;right:-40px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#A0E0FF 0%,#F953C6 60%,transparent 100%);opacity:0.5;filter:blur(20px);}
+.eyebrow-pink{color:#FF6FC9;font-weight:700;font-size:0.85rem;letter-spacing:2px;margin-bottom:10px;position:relative;}
+h2.s2-h2{
+  font-family:'Baloo 2',sans-serif;font-weight:800;color:#FFF6C8;
+  font-size:2.3rem;line-height:1.1;margin-bottom:18px;position:relative;
+}
+.s2-sub{color:#d8c8e8;font-size:0.85rem;line-height:1.6;margin-bottom:30px;position:relative;}
+.pain-row{display:flex;align-items:flex-start;gap:0;margin-bottom:50px;position:relative;}
+.pain-avatar{
+  width:46px;height:46px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,#F953C6,#FFD93D);
+  border:3px solid #1a1228;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;color:#1a1228;font-size:1rem;
+  margin-right:-18px;margin-top:6px;z-index:2;
+}
+.pain-card{
+  background:#FFF3C4;color:#3a2a10;border-radius:14px;
+  padding:16px 16px 16px 28px;flex:1;
+  box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+.pain-tag{
+  display:inline-block;background:#FFE05C;font-weight:700;
+  font-size:0.78rem;padding:3px 10px;border-radius:6px;margin-bottom:8px;
+}
+.pain-card p{font-size:0.8rem;line-height:1.55;color:#4a3a1a;}
+.row-right{flex-direction:row-reverse;}
+.row-right .pain-avatar{margin-right:0;margin-left:-18px;}
+.row-right .pain-card{padding:16px 28px 16px 16px;text-align:right;}
+
+/* ============ SCREEN 3 — WHAT'S INSIDE ============ */
+.s3{
+  background:linear-gradient(160deg,#0d0518 0%,#3a1a4a 50%,#7a1850 100%);
+  padding:50px 22px 60px;position:relative;overflow:hidden;min-height:950px;
+}
+.s3-eyebrow{color:#5FFFD0;font-weight:700;font-size:0.95rem;margin-bottom:6px;}
+h2.s3-h2{
+  font-family:'Baloo 2',sans-serif;font-weight:800;font-size:2rem;
+  line-height:1.15;margin-bottom:14px;
+}
+.s3-h2 .grad1{background:linear-gradient(90deg,#5FFFD0,#FF8E53,#F953C6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.s3-sub{color:#e8d8f0;font-size:0.88rem;line-height:1.5;margin-bottom:30px;}
+.kit-card{
+  background:#D9E8E0;color:#1a2a22;border-radius:18px;
+  padding:20px 20px 20px 50px;margin-bottom:36px;position:relative;
+  box-shadow:0 10px 26px rgba(0,0,0,0.35);
+}
+.kit-bignum{
+  position:absolute;left:-14px;top:14px;
+  font-family:'Baloo 2',sans-serif;font-weight:800;font-size:2.6rem;
+  color:#FF8E53;text-shadow:2px 2px 0 #1a1228;
+}
+.kit-card h4{font-size:1.05rem;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:8px;color:#1a2a22;}
+.kit-card p{font-size:0.82rem;line-height:1.55;color:#3a4a40;margin-bottom:10px;}
+.kit-meme{font-size:0.76rem;color:#5a6a60;font-style:italic;}
+.star-deco{position:absolute;font-size:1.4rem;opacity:0.85;}
+.star1{top:-10px;right:10px;}
+.star2{bottom:-10px;left:-6px;}
+
+/* ============ SCREEN 4 — ROADMAP ============ */
+.s4{background:linear-gradient(180deg,#1a0a2e,#2d1248);padding:50px 22px;position:relative;overflow:hidden;min-height:1050px;}
+.s4-eyebrow{
+  font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1.3rem;
+  color:#FF8E53;margin-bottom:6px;
+}
+h2.s4-h2{
+  font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1.9rem;
+  line-height:1.1;color:#5FFFD0;letter-spacing:-0.5px;margin-bottom:10px;
+}
+.s4-sub{color:#c8b8d8;font-size:0.85rem;margin-bottom:30px;}
+.roadmap-wrap{display:flex;gap:14px;position:relative;}
+.roadmap-wrap:not(:last-child)::before{
+  content:'';position:absolute;left:35px;top:44px;bottom:-18px;width:2px;
+  background:#fff;opacity:0.5;z-index:0;
+}
+.dots-col{display:flex;flex-direction:column;align-items:center;width:46px;flex-shrink:0;position:relative;z-index:1;}
+.dot-wrap{display:flex;flex-direction:column;align-items:center;}
+.day-dot{
+  width:44px;height:44px;border-radius:50%;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Baloo 2',sans-serif;font-weight:800;font-size:0.85rem;color:#fff;
+  box-shadow:0 4px 10px rgba(0,0,0,0.4);
+}
+.dot1{background:radial-gradient(circle at 35% 30%,#FF9D5C,#FF4D4D);}
+.dot2{background:radial-gradient(circle at 35% 30%,#5FB8FF,#2D5FFF);}
+.dot3{background:radial-gradient(circle at 35% 30%,#FF6FC9,#C2185B);}
+.dot4{background:radial-gradient(circle at 35% 30%,#E25FFF,#9B30FF);}
+.dot5{background:radial-gradient(circle at 35% 30%,#7FFF9D,#1FA855);}
+.dot6{background:radial-gradient(circle at 35% 30%,#FFD93D,#FF8E53);}
+.dot7{background:radial-gradient(circle at 35% 30%,#FF9D5C,#FF4D4D);}
+.day-connector{width:2px;flex:1;background:#fff;opacity:0.6;min-height:30px;}
+.days-col{flex:1;}
+.day-row-item{display:flex;align-items:flex-start;}
+.day-block{
+  background:#161025;border-radius:12px;padding:14px 16px;margin-bottom:18px;
+  flex:1;
+}
+.day-tag{font-size:0.68rem;color:#999;font-weight:600;letter-spacing:1px;margin-bottom:4px;}
+.day-block h4{font-size:0.92rem;font-weight:700;color:#fff;margin-bottom:6px;}
+.day-block p{font-size:0.78rem;color:#aaa;line-height:1.5;margin-bottom:8px;}
+.day-meme-box{
+  background:#0d0818;border-radius:8px;padding:8px 10px;
+  font-size:0.72rem;color:#888;font-style:italic;
+}
+
+/* ============ SCREEN 5 — TESTIMONIALS ============ */
+.s5{background:#050505;padding:50px 22px;position:relative;overflow:hidden;min-height:850px;}
+.s5-glow{position:absolute;top:120px;left:50%;transform:translateX(-50%);width:60px;height:200px;background:linear-gradient(to bottom,rgba(150,180,255,0.5),transparent);filter:blur(10px);}
+h2.s5-eyebrow{font-weight:800;font-size:0.95rem;color:#fff;letter-spacing:1.5px;text-align:left;margin-bottom:10px;}
+h2.s5-h2{
+  font-family:'Baloo 2',sans-serif;font-weight:800;font-size:2rem;
+  color:#FF8E53;display:flex;align-items:center;gap:10px;margin-bottom:34px;
+}
+.testi-card{
+  background:#15151c;border-radius:14px;padding:18px 18px;margin-bottom:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.4);position:relative;
+}
+.testi-bar{position:absolute;top:0;left:0;right:0;height:3px;border-radius:14px 14px 0 0;}
+.tb1{background:linear-gradient(90deg,#5FD9FF,#5FFFD0);}
+.tb2{background:linear-gradient(90deg,#FFD93D,#FF8E53);}
+.tb3{background:linear-gradient(90deg,#F953C6,#9B30FF);}
+.testi-tag{font-size:0.72rem;color:#777;font-style:italic;margin-bottom:10px;}
+.testi-text{font-size:0.85rem;line-height:1.6;color:#ddd;margin-bottom:14px;}
+.testi-foot{display:flex;align-items:center;gap:10px;}
+.testi-av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:0.9rem;flex-shrink:0;}
+.av-green{background:#3FA86B;}
+.av-orange{background:#FF6B3D;}
+.av-purple{background:#9B30FF;}
+.testi-name{font-size:0.85rem;font-weight:700;color:#fff;}
+.testi-handle{font-size:0.72rem;color:#888;}
+.testi-stars{font-size:0.75rem;color:#FFD93D;margin-top:2px;}
+
+/* ============ SCREEN 6 — FINAL CTA ============ */
+.s6{
+  background:#000;
+  background-image:radial-gradient(circle at 30% 85%, #F953C6 0%, transparent 45%),
+                    radial-gradient(circle at 70% 90%, #7B5FFF 0%, transparent 50%);
+  padding:80px 22px 60px;text-align:center;min-height:900px;
+  display:flex;flex-direction:column;justify-content:center;
+}
+h2.s6-h2{
+  font-family:'Baloo 2',sans-serif;font-weight:800;
+  font-size:2.1rem;line-height:1.15;letter-spacing:-0.5px;margin-bottom:18px;
+}
+.s6-line1{color:#fff;display:block;}
+.s6-line2{display:block;}
+.s6-line2 .o{color:#FF8E53;}
+.s6-line2 .y{color:#FFD93D;}
+.s6-line2 .g{color:#A8FF78;}
+.s6-desc{font-size:0.88rem;color:#ccc;line-height:1.7;max-width:300px;margin:0 auto 22px;}
+.s6-meme{font-size:0.82rem;color:#999;font-style:italic;margin-bottom:36px;}
+.btn-final{
+  display:inline-block;background:linear-gradient(135deg,#FFD93D,#A8FF78);
+  color:#1a1a3e;font-weight:800;font-size:1.05rem;
+  padding:18px 30px;border-radius:50px;text-decoration:none;
+  box-shadow:0 10px 30px rgba(168,255,120,0.3);margin-bottom:20px;
+}
+.s6-note{font-size:0.78rem;color:#888;}
+
+@media(min-width:480px){
+  .page{box-shadow:0 0 60px rgba(0,0,0,0.5);}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ===== SCREEN 1: HERO ===== -->
+  <section class="s1">
+    <div class="s1-top">
+      <div class="logo">ReelReady</div>
+      <a href="#kit" class="kit-btn">Get the Kit →</a>
+    </div>
+    <div class="s1-body">
+      <div class="s1-bg-grid"></div>
+      <div class="free-pill"><span class="check">✅</span> Free Kit · No Card Needed · Works on any phone</div>
+
+      <div class="hero-ring-wrap">
+        <div class="chrome-ring"></div>
+        <h1 class="hero-h1">
+          <span class="hl-orange">Make Your</span><br>
+          <span class="hl-yellow">First 3 Reels in</span><br>
+          <span class="hl-green">7 Days</span>
+        </h1>
+      </div>
+
+      <div class="hero-desc">A free step-by-step kit for total beginners. Just your phone. No camera, no experience, no followers needed.</div>
+
+      <div class="hero-img-wrap">
+        <div class="hero-orb"></div>
+        <svg class="hero-phone-img" viewBox="0 0 200 320" xmlns="http://www.w3.org/2000/svg">
+          <!-- hand -->
+          <path d="M40 230 Q20 210 25 180 Q28 160 45 150 L60 220 Q70 250 55 270 Q40 285 30 270 Z" fill="#E8A67D"/>
+          <path d="M45 150 Q42 130 55 120 Q65 115 70 130 L78 195" fill="none" stroke="#E8A67D" stroke-width="16" stroke-linecap="round"/>
+          <!-- phone body -->
+          <rect x="55" y="40" width="100" height="200" rx="18" fill="#161616" stroke="#3a3a3a" stroke-width="3"/>
+          <rect x="63" y="52" width="84" height="165" rx="6" fill="#000"/>
+          <!-- screen content: reel preview -->
+          <rect x="63" y="52" width="84" height="165" rx="6" fill="url(#reelGrad)"/>
+          <circle cx="105" cy="125" r="16" fill="rgba(255,255,255,0.3)"/>
+          <path d="M99 117 L99 133 L113 125 Z" fill="#fff"/>
+          <rect x="70" y="180" width="40" height="6" rx="3" fill="rgba(255,255,255,0.8)"/>
+          <rect x="70" y="192" width="60" height="5" rx="2.5" fill="rgba(255,255,255,0.5)"/>
+          <circle cx="135" cy="200" r="4" fill="#fff"/>
+          <circle cx="135" cy="200" r="4" fill="#fff" opacity="0.5" transform="translate(0,12)"/>
+          <!-- notch -->
+          <rect x="92" y="46" width="26" height="6" rx="3" fill="#161616"/>
+          <defs>
+            <linearGradient id="reelGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F953C6"/>
+              <stop offset="50%" stop-color="#FF8E53"/>
+              <stop offset="100%" stop-color="#7B5FFF"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="float-icon fi-img">🖼️</div>
+        <div class="float-icon fi-chat">💬</div>
+        <div class="float-icon fi-heart">❤️</div>
+        <div class="float-icon fi-hash">#</div>
+        <div class="float-icon fi-at">@</div>
+      </div>
+
+      <a href="#kit" class="btn-rocket">🚀 Get the Free Kit</a>
+      <a href="#inside" class="see-inside">See what's inside →</a>
+      <div class="s1-pink-fade"></div>
+    </div>
+  </section>
+
+  <!-- ===== SCREEN 2: STRUGGLE ===== -->
+  <section class="s2">
+    <div class="s2-glow1"></div>
+    <div class="s2-glow2"></div>
+    <div class="s2-blob"></div>
+    <div class="eyebrow-pink">THE STRUGGLE IS REAL</div>
+    <h2 class="s2-h2">We've all been here. 💀</h2>
+    <p class="s2-sub">Every creator you follow was once stuck in the exact same loop. Here's how it goes:</p>
+
+    <div class="pain-row">
+      <div class="pain-avatar">K</div>
+      <div class="pain-card">
+        <span class="pain-tag">"I don't know what to film 📹"</span>
+        <p>You open the camera, stare at yourself for 3 seconds, then close it and watch Netflix instead. Our Idea Bank gives you 30 done-for-you Reel prompts. Pick one. Film it. Done.</p>
+      </div>
+    </div>
+
+    <div class="pain-row row-right">
+      <div class="pain-avatar" style="background:linear-gradient(135deg,#FF6FC9,#9B30FF);">A</div>
+      <div class="pain-card">
+        <span class="pain-tag">"My phone isn't good enough" 📱</span>
+        <p>Viral Reels are filmed on iPhones. Androids. Potato cameras. The cheat sheet shows you how to make any phone look cinematic — using literally just sunlight.</p>
+      </div>
+    </div>
+
+    <div class="pain-row">
+      <div class="pain-avatar" style="background:linear-gradient(135deg,#5FD9FF,#5FFFD0);">Y</div>
+      <div class="pain-card">
+        <span class="pain-tag">"Editing looks so complicated" ✂️</span>
+        <p>Our editing walkthrough is screen-by-screen, tap-by-tap. If you can send a WhatsApp voice note, you can edit a Reel. No cap.</p>
+      </div>
+    </div>
+
+    <div class="pain-row row-right">
+      <div class="pain-avatar" style="background:linear-gradient(135deg,#FFD93D,#FF8E53);">S</div>
+      <div class="pain-card">
+        <span class="pain-tag">"What if nobody watches it?" 😨</span>
+        <p>We'll teach you the first-Reel formula that actually gets eyes — our caption + hashtag templates are built to push to Explore, not just your followers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCREEN 3: WHAT'S INSIDE ===== -->
+  <section class="s3" id="inside">
+    <div class="s3-eyebrow">what's inside →</div>
+    <h2 class="s3-h2"><span class="grad1">Everything in the Kit 🎁</span></h2>
+    <p class="s3-sub">Five tools that actually move you from "I'll start soon" to posted.</p>
+
+    <div class="kit-card">
+      <span class="star-deco star1">★</span>
+      <div class="kit-bignum">1</div>
+      <h4>🎯 30-Prompt Idea Bank</h4>
+      <p>No more blank-mind paralysis. 30 Reel ideas across lifestyle, education, and entertainment — all you have to do is pick one and film it today.</p>
+      <p class="kit-meme">✦ "the bar is on the floor and I still can't step over it" — not anymore bestie</p>
+    </div>
+
+    <div class="kit-card">
+      <span class="star-deco star1">★</span>
+      <div class="kit-bignum">2</div>
+      <h4>📸 Filming Cheat Sheet</h4>
+      <p>Lighting, angles, framing — everything you need to make your bedroom look like a studio. One page. Zero overwhelm.</p>
+      <p class="kit-meme">✦ sunlight + windowsill = your ring light. you're welcome.</p>
+    </div>
+
+    <div class="kit-card">
+      <span class="star-deco star1">★</span>
+      <div class="kit-bignum">3</div>
+      <h4>✂️ CapCut Editing Guide</h4>
+      <p>Screen-by-screen walkthrough. Add text, transitions, audio, and captions in under 20 mins. Works on Android and iPhone.</p>
+      <p class="kit-meme">✦ No Further Questions — it just works.</p>
+    </div>
+
+    <div class="kit-card">
+      <span class="star-deco star1">★</span>
+      <div class="kit-bignum">4</div>
+      <h4>📝 Caption + Hashtag Templates</h4>
+      <p>15 copy-paste captions and a hashtag formula built to push your Reel to the Explore page even with 0 followers.</p>
+      <p class="kit-meme">✦ aura farming, but for your content strategy</p>
+    </div>
+
+    <div class="kit-card" style="margin-bottom:0;">
+      <span class="star-deco star1">★</span>
+      <span class="star-deco star2">★</span>
+      <div class="kit-bignum">5</div>
+      <h4>📅 7-Day Posting Roadmap</h4>
+      <p>Know exactly what to do every morning for a week. No decision fatigue, no guesswork. Just follow the plan.</p>
+      <p class="kit-meme">✦ "covered a lot of ground" — you, by Day 7</p>
+    </div>
+  </section>
+
+  <!-- ===== SCREEN 4: ROADMAP ===== -->
+  <section class="s4">
+    <div class="s4-eyebrow">The Roadmap</div>
+    <h2 class="s4-h2">YOUR 7-DAY JOURNEY 🗺️</h2>
+    <p class="s4-sub">This is the plan. Follow it. Don't overthink it.</p>
+
+    <div class="roadmap-wrap">
+      <div class="dots-col">
+        <div class="day-dot dot1">D1</div>
+      </div>
+      <div class="days-col">
+        <div class="day-block">
+          <div class="day-tag">DAY 1 · 15 MINS</div>
+          <h4>Pick your niche & one Reel idea</h4>
+          <p>Open the Idea Bank. Pick something that genuinely interests you. Write it down. That's it — you're done for today.</p>
+          <div class="day-meme-box">POV: finally making a decision instead of "I'll think about it" 💀</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roadmap-wrap">
+      <div class="dots-col">
+        <div class="day-dot dot2">D2</div>
+      </div>
+      <div class="days-col">
+        <div class="day-block">
+          <div class="day-tag">DAY 2 · 20 MINS</div>
+          <h4>Set up your filming spot</h4>
+          <p>Follow the cheat sheet. Find the best natural light in your home. Film a 5-second test clip. Done.</p>
+          <div class="day-meme-box">window + front camera = professional setup (trust)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roadmap-wrap">
+      <div class="dots-col">
+        <div class="day-dot dot3">D3</div>
+      </div>
+      <div class="days-col">
+        <div class="day-block">
+          <div class="day-tag">DAY 3 · 30 MINS</div>
+          <h4>Film Reel #1 — imperfect is perfect</h4>
+          <p>Record in 3 short clips. Don't re-record more than 3 times. The algorithm rewards consistency, not perfection.</p>
+          <div class="day-meme-box">villain turned hero arc begins here 🔥</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roadmap-wrap">
+      <div class="dots-col">
+        <div class="day-dot dot4">D4</div>
+      </div>
+      <div class="days-col">
+        <div class="day-block">
+          <div class="day-tag">DAY 4 · 45 MINS</div>
+          <h4>Edit your Reel in CapCut</h4>
+          <p>Open the guide, follow every step. Add your text, transitions, audio. Export as MP4. You'll be surprised how fast this goes.</p>
+          <div class="day-meme-box">me after editing: wait that was actually easy?? 😭</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roadmap-wrap">
+      <div class="dots-col">
+        <div class="day-dot dot5">D5</div>
+      </div>
+      <div class="days-col">
+        <div class="day-block">
+          <div class="day-tag">DAY 5 · 10 MINS</div>
+          <h4>Post Reel #1 — you're officially a creator</h4>
+          <p>Grab a caption template, add your hashtags, hit share. Don't overthink the timing. Just post.</p>
+          <div class="day-meme-box">this is it, this is the main character moment.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roadmap-wrap">
+      <div class="dots-col">
+        <div class="day-dot dot6">D6</div>
+      </div>
+      <div class="days-col">
+        <div class="day-block">
+          <div class="day-tag">DAY 6 · 1 HOUR</div>
+          <h4>Film & post Reel #2</h4>
+          <p>You'll be so much faster today. Film, edit, post — all in one afternoon. The second one is always easier.</p>
+          <div class="day-meme-box">if you know you know 👀</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roadmap-wrap">
+      <div class="dots-col">
+        <div class="day-dot dot7">D7</div>
+      </div>
+      <div class="days-col">
+        <div class="day-block" style="margin-bottom:0;">
+          <div class="day-tag">DAY 7 · 1 HOUR</div>
+          <h4>Reel #3 + map out Week 2</h4>
+          <p>Post your third Reel. Then take 10 mins to plan next week using the roadmap. You've covered a lot of ground. 🎉</p>
+          <div class="day-meme-box">gut genug — you are good enough. always were. ✨</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCREEN 5: TESTIMONIALS ===== -->
+  <section class="s5">
+    <div class="s5-glow"></div>
+    <div class="s5-eyebrow">REAL PEOPLE, REAL RESULTS</div>
+    <h2 class="s5-h2">The DMs don't lie 💌</h2>
+
+    <div class="testi-card">
+      <div class="testi-bar tb1"></div>
+      <div class="testi-tag">"but make it make sense" — it really did</div>
+      <p class="testi-text">"I'm 34, not 'chronically online', and had no clue how Reels work. The 7-day roadmap made it feel totally doable. Didn't skip a single day. Posted all 3 Reels. My family thought I hired someone 😊"</p>
+      <div class="testi-foot">
+        <div class="testi-av av-green">M</div>
+        <div>
+          <div class="testi-name">Meena T.</div>
+          <div class="testi-handle">@meenalifestyle · Lifestyle creator</div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-bar tb2"></div>
+      <div class="testi-tag">💬 Actual DM received</div>
+      <p class="testi-text">"I'd been saying 'I'll start posting next week' for 8 months straight. Downloaded this on a Monday, posted my first Reel on Wednesday. It literally just tells you what to do. No fluff."</p>
+      <div class="testi-foot">
+        <div class="testi-av av-orange">S</div>
+        <div>
+          <div class="testi-name">Shreya M.</div>
+          <div class="testi-handle">@shreyacreates · 0 → 1.4K in 3 weeks</div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-bar tb3"></div>
+      <div class="testi-tag">🎬 geek Patrick made activated</div>
+      <p class="testi-text">"The editing walkthrough alone was worth it. I had no idea what transitions even were. My third Reel hit 8K views with literally zero followers. I was NOT ready for that."</p>
+      <div class="testi-foot">
+        <div class="testi-av av-purple">R</div>
+        <div>
+          <div class="testi-name">Rahul K.</div>
+          <div class="testi-handle">@rahulcooks · Food creator</div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCREEN 6: FINAL CTA ===== -->
+  <section class="s6" id="kit">
+    <h2 class="s6-h2">
+      <span class="s6-line1">Stop Drafting.</span>
+      <span class="s6-line2"><span class="o">S</span><span class="y">t</span><span class="g">a</span><span class="o">r</span><span class="y">t</span> <span class="g">P</span><span class="o">o</span><span class="y">s</span><span class="g">t</span><span class="o">i</span><span class="y">n</span><span class="g">g.</span></span>
+    </h2>
+    <p class="s6-desc">The Content Creator Kit is completely free. Download it right now and make your first Reel this week. Your future followers are waiting.</p>
+    <p class="s6-meme">✦ "a change in perspective" — you, 7 days from now ✨</p>
+    <a href="#kit" class="btn-final">🎬 Download the Free Kit Now</a>
+    <p class="s6-note">100% Free · Instant Download · Any Phone · Any Skill Level</p>
+  </section>
+
+</div>
+</body>
+</html>
